@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Dwi Susanti_Menghindari Sikap Tercela Melalui Kisah Tsa'labah</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--sky:#4db8e8;--sky2:#bfeaff;--emerald:#0e9f6e;--emerald2:#0b7a55;--cream:#fff8e7;--gold:#f5b921;--gold2:#d9940d;--ink:#23404f;--red:#e05252;--card:#ffffff}
+body{margin:0;font-family:'Comic Sans MS','Baloo 2','Segoe UI Rounded',system-ui,sans-serif;color:var(--ink);background:linear-gradient(180deg,var(--sky2) 0%,#e8f9ff 45%,#fff3d6 100%);min-height:100vh}
+button{font-family:inherit;cursor:pointer;border:none}
+.wrap{max-width:860px;margin:0 auto;padding:14px 14px 90px}
+.page{display:none;animation:fadeIn .45s ease}
+.page.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+h1,h2,h3{margin:.2em 0}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,248,231,.95);backdrop-filter:blur(4px);border-bottom:3px solid var(--gold);padding:8px 12px;display:flex;align-items:center;gap:8px}
+.topbar .ttl{font-weight:bold;font-size:15px;flex:1}
+.iconbtn{background:var(--emerald);color:#fff;border-radius:14px;padding:9px 13px;font-size:15px;font-weight:bold;box-shadow:0 3px 0 var(--emerald2)}
+.iconbtn:active{transform:translateY(2px);box-shadow:none}
+.progresswrap{background:#dceef5;border-radius:99px;height:16px;overflow:hidden;border:2px solid #fff;flex:2;max-width:260px}
+.progressbar{height:100%;width:0;background:linear-gradient(90deg,var(--emerald),var(--gold));border-radius:99px;transition:width .6s ease}
+.hero{text-align:center;padding-top:8px}
+.hero h1{font-size:clamp(30px,7.5vw,52px);color:var(--emerald2);text-shadow:2px 2px 0 #fff,4px 4px 0 rgba(245,185,33,.55);letter-spacing:.5px;line-height:1.1}
+.hero .sub{font-size:clamp(16px,4.2vw,23px);font-weight:bold;color:#8a5a00;background:rgba(255,255,255,.75);display:inline-block;padding:6px 16px;border-radius:99px;border:2px dashed var(--gold)}
+.slogan{font-size:clamp(15px,4vw,20px);font-weight:bold;color:var(--emerald2);margin:10px 0 2px}
+.scenebox{border-radius:24px;overflow:hidden;border:4px solid #fff;box-shadow:0 8px 24px rgba(35,64,79,.25);margin:12px 0;background:#bfeaff}
+.scenebox svg{display:block;width:100%;height:auto}
+.cloud{animation:drift 14s linear infinite}
+.cloud2{animation:drift 20s linear infinite reverse}
+@keyframes drift{from{transform:translateX(-30px)}to{transform:translateX(60px)}}
+.bird{animation:fly 7s ease-in-out infinite alternate}
+@keyframes fly{from{transform:translate(0,0)}to{transform:translate(46px,-14px)}}
+.sunrays{transform-origin:center;animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bob{animation:bob 2.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.bigbtn{display:block;width:100%;max-width:440px;margin:12px auto;padding:16px 20px;font-size:clamp(19px,5vw,24px);font-weight:bold;color:#fff;border-radius:22px;background:linear-gradient(180deg,#14c07f,var(--emerald2));box-shadow:0 6px 0 #075c3f;transition:transform .12s}
+.bigbtn:active{transform:translateY(4px);box-shadow:0 2px 0 #075c3f}
+.bigbtn.gold{background:linear-gradient(180deg,#ffc93c,var(--gold2));box-shadow:0 6px 0 #a96f06}
+.bigbtn.blue{background:linear-gradient(180deg,#5cc4f2,#1d8fc4);box-shadow:0 6px 0 #14688f}
+.btnrow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.btnrow .bigbtn{width:auto;flex:1;min-width:150px}
+.menu{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
+@media(min-width:640px){.menu{grid-template-columns:repeat(4,1fr)}}
+.mcard{background:var(--card);border-radius:22px;padding:16px 8px 12px;text-align:center;box-shadow:0 5px 0 rgba(35,64,79,.18);border:3px solid #ffe9b0;position:relative;transition:transform .15s;font-size:15px;font-weight:bold;color:var(--ink)}
+.mcard:active{transform:scale(.94) rotate(-1deg)}
+.mcard .ic{font-size:44px;display:block;line-height:1.15}
+.mcard .done{position:absolute;top:6px;right:8px;background:var(--emerald);color:#fff;border-radius:50%;width:26px;height:26px;line-height:26px;font-size:16px;display:none}
+.mcard.finished .done{display:block}
+.panel{background:var(--card);border-radius:24px;padding:18px;box-shadow:0 6px 20px rgba(35,64,79,.15);border:3px solid #ffe9b0;margin:14px 0}
+.panel h2{color:var(--emerald2);font-size:clamp(22px,5.5vw,30px);text-align:center}
+ul.tujuan{font-size:clamp(16px,4.3vw,19px);line-height:1.55;padding-left:6px;list-style:none}
+ul.tujuan li{margin:12px 0;background:#f2fbf6;border-left:6px solid var(--emerald);border-radius:12px;padding:10px 12px}
+.note{background:#fff4d6;border:2px dashed var(--gold2);border-radius:16px;padding:12px 14px;font-size:14.5px;line-height:1.5;margin:12px 0}
+.note b{color:#8a5a00}
+.cards{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:640px){.cards{grid-template-columns:1fr 1fr}}
+.acard{border-radius:20px;padding:14px;text-align:left;width:100%;font-size:16px;color:var(--ink);box-shadow:0 4px 0 rgba(35,64,79,.15)}
+.acard.bad{background:#ffe9e9;border:3px solid #f3b1b1}
+.acard.good{background:#e4f8ee;border:3px solid #9fe3c2}
+.acard h3{font-size:21px}
+.acard .ic{font-size:38px;float:right}
+.acard .detail{display:none;margin-top:8px;line-height:1.55}
+.acard.open .detail{display:block}
+.acard .tap{font-size:13px;color:#7a8b94;font-weight:bold}
+.secttl{text-align:center;font-size:clamp(20px,5.5vw,27px);margin:18px 0 6px}
+.choice{display:block;width:100%;text-align:left;background:#fff;border:3px solid #cfe8f2;border-radius:18px;padding:14px 16px;font-size:clamp(16px,4.4vw,19px);margin:10px 0;box-shadow:0 4px 0 rgba(35,64,79,.12);line-height:1.45;color:var(--ink)}
+.choice:active{transform:scale(.98)}
+.choice.right{background:#dff7e9;border-color:var(--emerald)}
+.choice.wrong{background:#ffe3e3;border-color:var(--red)}
+.choice:disabled{opacity:.85}
+.qhead{display:flex;justify-content:space-between;align-items:center;font-weight:bold;flex-wrap:wrap;gap:6px}
+.pill{background:var(--gold);color:#5c3d00;border-radius:99px;padding:5px 14px}
+.pill.green{background:var(--emerald);color:#fff}
+.qtext{font-size:clamp(18px,5vw,23px);font-weight:bold;line-height:1.5;margin:12px 0}
+.feedback{border-radius:16px;padding:13px 15px;font-size:16.5px;line-height:1.55;margin:12px 0;display:none}
+.feedback.ok{background:#dff7e9;border:2px solid var(--emerald);display:block}
+.feedback.no{background:#fff0e0;border:2px solid #f0a04b;display:block}
+.stars{font-size:40px;text-align:center;letter-spacing:6px}
+.starpop{display:inline-block;animation:pop .6s ease both}
+@keyframes pop{0%{transform:scale(0) rotate(-40deg);opacity:0}70%{transform:scale(1.5) rotate(10deg)}100%{transform:scale(1);opacity:1}}
+.modal{display:none;position:fixed;inset:0;background:rgba(20,45,60,.55);z-index:100;align-items:center;justify-content:center;padding:16px}
+.modal.show{display:flex}
+.modalbox{background:var(--cream);border-radius:26px;border:4px solid var(--gold);max-width:520px;width:100%;padding:22px;max-height:88vh;overflow:auto;animation:fadeIn .3s ease;line-height:1.6;font-size:16.5px}
+.modalbox h2{color:var(--emerald2);text-align:center}
+input[type=text],input[type=url]{width:100%;padding:14px;font-size:18px;border:3px solid #cfe8f2;border-radius:16px;font-family:inherit;margin:8px 0}
+.vidbox{aspect-ratio:16/9;background:#12303f;border-radius:20px;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#dff3ff;text-align:center;padding:16px}
+.vidbox video,.vidbox iframe{width:100%;height:100%;border:0}
+.dash{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{background:#f2fbf6;border:3px solid #cdeeda;border-radius:18px;padding:14px;text-align:center}
+.stat .v{font-size:32px;font-weight:bold;color:var(--emerald2)}
+.stat .l{font-size:14px;font-weight:bold;color:#5b7380}
+.badge{display:inline-block;background:linear-gradient(135deg,#ffe29a,#ffc93c);border:2px solid var(--gold2);color:#6b4700;font-weight:bold;border-radius:99px;padding:7px 16px;margin:5px;font-size:15px}
+.badge.locked{background:#eef2f4;border-color:#cfdbe1;color:#93a7b1}
+.review{border-left:6px solid #cfe8f2;padding:10px 12px;margin:12px 0;background:#fbfdfe;border-radius:12px;line-height:1.55;font-size:15.5px}
+.review.ok{border-left-color:var(--emerald)}
+.review.no{border-left-color:var(--red)}
+.backbtn{margin-top:16px}
+@media print{.topbar,.bigbtn,.iconbtn{display:none!important}body{background:#fff}.page{display:none!important}#page-hasil{display:block!important}}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="ttl">🌙 Petualangan Akhlak Mulia</span>
+  <div class="progresswrap" title="Progres belajar"><div class="progressbar" id="progressBar"></div></div>
+  <button class="iconbtn" id="musicBtn" onclick="toggleMusic()" title="Musik latar">🎵</button>
+  <button class="iconbtn" onclick="toggleFS()" title="Layar penuh">⛶</button>
+</div>
+<div class="wrap">
+
+<!-- HOME -->
+<section class="page active" id="page-home">
+  <div class="hero">
+    <h1>PETUALANGAN<br>AKHLAK MULIA</h1>
+    <div class="sub">Dwi Susanti_Menghindari Sikap Tercela Melalui Kisah Tsa'labah</div>
+    <div class="scenebox" id="heroScene"></div>
+    <p class="slogan">⭐ Belajar dari Kisah, Menjadi Anak Berakhlak Mulia! ⭐</p>
+    <p style="font-size:16px">Akidah Akhlak • Kelas 4 MI/SD</p>
+  </div>
+  <button class="bigbtn" onclick="go('menu')">▶️ MULAI BELAJAR</button>
+  <div class="btnrow">
+    <button class="bigbtn blue" onclick="openModal('modalPetunjuk')">❓ PETUNJUK</button>
+    <button class="bigbtn gold" onclick="openModal('modalProfil')">👤 PROFIL</button>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="page" id="page-menu">
+  <div class="panel"><h2>🗺️ Menu Utama</h2>
+  <p style="text-align:center;font-size:17px">Pilih petualanganmu hari ini! Tanda ✅ artinya sudah selesai.</p>
+  <div class="menu" id="menuGrid"></div></div>
+  <button class="bigbtn blue backbtn" onclick="go('home')">🏠 Kembali ke Awal</button>
+</section>
+
+<!-- TUJUAN -->
+<section class="page" id="page-tujuan">
+  <div class="panel"><h2>🎯 Tujuan Pembelajaran</h2>
+  <p style="font-size:17px">Setelah mengikuti pembelajaran ini, kamu diharapkan mampu:</p>
+  <ul class="tujuan">
+    <li>📖 Menceritakan kembali kisah Tsa'labah.</li>
+    <li>🔍 Mengidentifikasi sikap tercela yang terdapat dalam kisah tersebut.</li>
+    <li>⚠️ Menjelaskan bahaya sifat sombong, kikir, dan tidak bersyukur.</li>
+    <li>💚 Menjelaskan pentingnya bersyukur, dermawan, rendah hati, dan taat kepada Allah Swt.</li>
+    <li>🌱 Membiasakan perilaku terpuji dalam kehidupan sehari-hari.</li>
+  </ul></div>
+  <button class="bigbtn" onclick="finishSection('tujuan');go('video')">Lanjut ke Video 🎬</button>
+  <button class="bigbtn blue backbtn" onclick="go('menu')">🗺️ Menu Utama</button>
+</section>
+
+<!-- VIDEO -->
+<section class="page" id="page-video">
+  <div class="panel"><h2>🎬 Video Pembelajaran</h2>
+    <p style="text-align:center;font-weight:bold;font-size:19px">Belajar Akhlak dari Kisah Tsa'labah</p>
+    <div class="vidbox" id="vidBox"><iframe src="https://drive.google.com/file/d/1bHNvYOlIVMDk6xWi_wnQKfhgUDEhxYwq/preview" data-src="https://drive.google.com/file/d/1bHNvYOlIVMDk6xWi_wnQKfhgUDEhxYwq/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe></div>
+    <p style="text-align:center;margin:6px 0 0">👆 Tekan tombol ▶️ pada pemutar video untuk menonton (membutuhkan koneksi internet).</p>
+    <details style="margin-top:10px">
+      <summary style="cursor:pointer;font-weight:bold;color:#0b6e4f">🔄 Ganti video (pilihan tambahan untuk guru)</summary>
+      <button class="bigbtn" onclick="document.getElementById('vidFile').click()">📁 Pilih File MP4 dari Perangkat</button>
+      <input type="file" id="vidFile" accept="video/mp4,video/*" style="display:none" onchange="loadLocalVideo(event)">
+      <p style="font-weight:bold;margin-bottom:0">Atau tempel tautan YouTube / Google Drive (butuh internet):</p>
+      <input type="url" id="ytUrl" placeholder="https://www.youtube.com/watch?v=... atau https://drive.google.com/file/d/...">
+      <button class="bigbtn gold" onclick="loadYouTube()">▶️ Putar dari Tautan</button>
+    </details>
+    <div class="note"><b>Ringkasan materi:</b> Tsa'labah dahulu hidup sederhana lalu berdoa meminta kekayaan. Setelah hartanya banyak, ia menjadi lalai, kikir, dan enggan berbagi. Kisah ini mengajarkan kita agar selalu bersyukur, dermawan, rendah hati, dan taat kepada Allah Swt. — harta adalah titipan yang harus digunakan untuk kebaikan.</div>
+    <div class="note"><b>Catatan untuk Guru:</b> Kisah Tsa'labah populer dalam sejumlah buku pelajaran Akidah Akhlak. Perlu diketahui, penilaian riwayat kisah ini <b>berbeda di kalangan ulama</b> dan sebagian menilai sanadnya lemah. Karena itu, kisah ini disajikan sebagai <b>kisah pelajaran akhlak</b>, bukan sebagai hadis sahih, dan detailnya tidak diklaim sebagai fakta sejarah yang pasti. Hikmahnya — bahaya kikir dan tidak bersyukur — tetap sejalan dengan ajaran Al-Qur'an dan hadis sahih tentang syukur dan kedermawanan.</div>
+  </div>
+  <button class="bigbtn blue backbtn" onclick="finishSection('video');go('menu')">🗺️ Kembali ke Menu</button>
+</section>
+
+<!-- MATERI -->
+<section class="page" id="page-materi">
+  <div class="panel"><h2>📖 Materi Akidah Akhlak</h2>
+  <p style="text-align:center;font-size:16.5px">Ketuk setiap kartu untuk membuka penjelasannya! 👆</p>
+  <h3 class="secttl" style="color:#c0392b">🚫 Sifat Tercela — Harus Dihindari</h3>
+  <div class="cards" id="cardsBad"></div>
+  <h3 class="secttl" style="color:var(--emerald2)">💚 Sifat Terpuji — Harus Dibiasakan</h3>
+  <div class="cards" id="cardsGood"></div></div>
+  <button class="bigbtn" onclick="finishSection('materi');go('game')">Lanjut ke Game 🎮</button>
+  <button class="bigbtn blue backbtn" onclick="go('menu')">🗺️ Menu Utama</button>
+</section>
+
+<!-- GAME -->
+<section class="page" id="page-game">
+  <div class="panel"><h2>🎮 Misi Menjadi Anak Berakhlak Mulia</h2>
+  <div id="gameArea"></div></div>
+  <button class="bigbtn blue backbtn" onclick="go('menu')">🗺️ Menu Utama</button>
+</section>
+
+<!-- KUIS -->
+<section class="page" id="page-kuis">
+  <div class="panel"><h2>🧠 Kuis Interaktif</h2>
+  <div id="quizArea"></div></div>
+  <button class="bigbtn blue backbtn" onclick="go('menu')">🗺️ Menu Utama</button>
+</section>
+
+<!-- EVALUASI -->
+<section class="page" id="page-evaluasi">
+  <div class="panel"><h2>📝 Evaluasi Akhir</h2>
+  <div id="evalArea"></div></div>
+  <button class="bigbtn blue backbtn" onclick="go('menu')">🗺️ Menu Utama</button>
+</section>
+
+<!-- HASIL -->
+<section class="page" id="page-hasil">
+  <div class="panel"><h2>🏆 Hasil Belajar</h2>
+    <p style="font-weight:bold">Nama Murid:</p>
+    <input type="text" id="namaInput" placeholder="Tulis namamu di sini...">
+    <button class="bigbtn" onclick="saveName()">💾 Simpan Nama</button>
+    <div id="dashArea"></div>
+    <button class="bigbtn gold" onclick="window.print()">🖨️ Cetak / Unduh Ringkasan</button>
+  </div>
+  <button class="bigbtn blue backbtn" onclick="go('menu')">🗺️ Menu Utama</button>
+</section>
+
+</div>
+
+<!-- MODALS -->
+<div class="modal" id="modalPetunjuk"><div class="modalbox">
+  <h2>❓ Petunjuk Penggunaan</h2>
+  <p>1️⃣ Tekan <b>MULAI BELAJAR</b> untuk membuka menu utama.</p>
+  <p>2️⃣ Ikuti urutannya: Tujuan → Video → Materi → Game → Kuis → Evaluasi.</p>
+  <p>3️⃣ Menu yang sudah selesai akan bertanda ✅ dan garis progres di atas akan bertambah.</p>
+  <p>4️⃣ Tombol 🎵 untuk menyalakan/mematikan musik, tombol ⛶ untuk layar penuh.</p>
+  <p>5️⃣ Di menu <b>Hasil Belajar</b>, tulis namamu lalu simpan. Hasilmu tersimpan di perangkat ini.</p>
+  <p>📱 Aplikasi ini bisa dibuka <b>tanpa internet</b> di HP Android maupun laptop.</p>
+  <button class="bigbtn" onclick="closeModal('modalPetunjuk')">Siap! 👍</button>
+</div></div>
+<div class="modal" id="modalProfil"><div class="modalbox">
+  <h2>👤 Profil Media Pembelajaran</h2>
+  <p><b>Penyusun:</b> Dwi Susanti</p>
+  <p><b>Mata Pelajaran:</b> Akidah Akhlak</p>
+  <p><b>Kelas:</b> 4 MI/SD</p>
+  <p><b>Materi:</b> Menghindari Sikap Tercela Melalui Kisah Tsa'labah</p>
+  <p><b>Judul:</b> Petualangan Akhlak Mulia</p>
+  <p style="text-align:center;font-weight:bold;color:var(--emerald2)">⭐ Belajar dari Kisah, Menjadi Anak Berakhlak Mulia! ⭐</p>
+  <button class="bigbtn" onclick="closeModal('modalProfil')">Tutup</button>
+</div></div>
+
+<script>
+'use strict';
+/* ============ SVG SCENES ============ */
+function sky(extra){return '<rect width="800" height="450" fill="#aee6ff"/><rect y="330" width="800" height="120" fill="#f2d492"/><path d="M0 330 Q200 300 400 330 T800 330 V450 H0 Z" fill="#eec987"/>'
+ +'<g class="sunrays" style="transform-origin:690px 75px"><circle cx="690" cy="75" r="52" fill="#ffe27a" opacity=".55"/></g><circle cx="690" cy="75" r="38" fill="#ffd93c"/><circle cx="678" cy="68" r="4" fill="#8a5a00"/><circle cx="702" cy="68" r="4" fill="#8a5a00"/><path d="M676 84 Q690 96 704 84" stroke="#8a5a00" stroke-width="4" fill="none" stroke-linecap="round"/>'
+ +'<g class="cloud" fill="#fff" opacity=".95"><ellipse cx="150" cy="70" rx="58" ry="24"/><ellipse cx="195" cy="58" rx="42" ry="20"/></g>'
+ +'<g class="cloud2" fill="#fff" opacity=".85"><ellipse cx="470" cy="48" rx="48" ry="19"/><ellipse cx="505" cy="38" rx="34" ry="16"/></g>'
+ +'<g class="bird" stroke="#23404f" stroke-width="4" fill="none" stroke-linecap="round"><path d="M300 90 q10 -10 20 0 q10 -10 20 0"/><path d="M360 120 q8 -8 16 0 q8 -8 16 0"/></g>'+(extra||'');}
+function mosque(x,y,s){return '<g transform="translate('+x+','+y+') scale('+s+')">'
+ +'<rect x="-90" y="-70" width="180" height="70" rx="8" fill="#fff6df" stroke="#d9b96a" stroke-width="3"/>'
+ +'<path d="M-62 -70 Q0 -150 62 -70 Z" fill="#0e9f6e"/><rect x="-3" y="-168" width="6" height="26" fill="#d9940d"/><circle cx="0" cy="-176" r="9" fill="#f5b921"/>'
+ +'<rect x="98" y="-150" width="26" height="150" rx="6" fill="#fff6df" stroke="#d9b96a" stroke-width="3"/><path d="M92 -150 Q111 -196 130 -150 Z" fill="#0e9f6e"/><circle cx="111" cy="-198" r="7" fill="#f5b921"/>'
+ +'<path d="M-20 0 v-38 a20 20 0 0 1 40 0 v38 Z" fill="#8a5a2b"/><rect x="-72" y="-48" width="24" height="34" rx="12" fill="#7fd4f7"/><rect x="48" y="-48" width="24" height="34" rx="12" fill="#7fd4f7"/></g>';}
+function house(x,y,s,big){var w=big?150:104,h=big?104:72,c=big?'#ffe3ae':'#f7e3bd';
+ return '<g transform="translate('+x+','+y+') scale('+s+')"><rect x="'+(-w/2)+'" y="'+(-h)+'" width="'+w+'" height="'+h+'" rx="8" fill="'+c+'" stroke="#c99e57" stroke-width="3"/>'
+ +'<path d="M'+(-w/2-14)+' '+(-h)+' Q0 '+(-h-46)+' '+(w/2+14)+' '+(-h)+' Z" fill="'+(big?'#0e9f6e':'#c98a4b')+'"/>'
+ +'<path d="M-16 0 v-40 a16 16 0 0 1 32 0 v40 Z" fill="#8a5a2b"/>'
+ +'<rect x="'+(-w/2+14)+'" y="'+(-h+18)+'" width="24" height="28" rx="10" fill="#7fd4f7"/>'
+ +(big?'<rect x="'+(w/2-38)+'" y="'+(-h+18)+'" width="24" height="28" rx="10" fill="#7fd4f7"/><circle cx="0" cy="'+(-h-52)+'" r="10" fill="#f5b921"/>':'')+'</g>';}
+function palm(x,y,s){return '<g transform="translate('+x+','+y+') scale('+s+')"><path d="M0 0 Q8 -70 2 -128" stroke="#9a6a35" stroke-width="13" fill="none" stroke-linecap="round"/>'
+ +'<g stroke="#1fae6b" stroke-width="9" fill="none" stroke-linecap="round"><path d="M2 -128 Q-52 -152 -84 -128"/><path d="M2 -128 Q56 -152 88 -126"/><path d="M2 -128 Q-30 -166 -62 -162"/><path d="M2 -128 Q36 -168 68 -160"/><path d="M2 -128 Q0 -170 -14 -182"/></g>'
+ +'<circle cx="-10" cy="-118" r="8" fill="#f5b921"/><circle cx="14" cy="-114" r="8" fill="#f5b921"/></g>';}
+function boy(x,y,s,shirt){return '<g class="bob" transform="translate('+x+','+y+') scale('+s+')">'
+ +'<rect x="-17" y="-58" width="34" height="46" rx="13" fill="'+(shirt||'#1d8fc4')+'"/><rect x="-16" y="-16" width="13" height="22" rx="6" fill="#33526b"/><rect x="4" y="-16" width="13" height="22" rx="6" fill="#33526b"/>'
+ +'<circle cx="-24" cy="-44" r="8" fill="#f2c184"/><circle cx="24" cy="-44" r="8" fill="#f2c184"/>'
+ +'<circle cx="0" cy="-82" r="25" fill="#f7cd96"/><path d="M-25 -88 a25 25 0 0 1 50 0 l0 -6 a25 20 0 0 0 -50 0 Z" fill="#4a2f1d"/>'
+ +'<circle cx="-9" cy="-82" r="3.4" fill="#23404f"/><circle cx="9" cy="-82" r="3.4" fill="#23404f"/><path d="M-8 -70 Q0 -62 8 -70" stroke="#23404f" stroke-width="3.4" fill="none" stroke-linecap="round"/>'
+ +'<circle cx="-16" cy="-72" r="5" fill="#ffb3a0" opacity=".8"/><circle cx="16" cy="-72" r="5" fill="#ffb3a0" opacity=".8"/></g>';}
+function girl(x,y,s){return '<g class="bob" transform="translate('+x+','+y+') scale('+s+')">'
+ +'<path d="M-20 -14 L0 -66 L20 -14 Z" fill="#e86aa8"/><rect x="-15" y="-16" width="12" height="20" rx="6" fill="#7a4a86"/><rect x="4" y="-16" width="12" height="20" rx="6" fill="#7a4a86"/>'
+ +'<circle cx="-23" cy="-42" r="8" fill="#f2c184"/><circle cx="23" cy="-42" r="8" fill="#f2c184"/>'
+ +'<circle cx="0" cy="-82" r="28" fill="#ff9ec7"/><circle cx="0" cy="-80" r="20" fill="#f7cd96"/>'
+ +'<circle cx="-7" cy="-80" r="3.2" fill="#23404f"/><circle cx="7" cy="-80" r="3.2" fill="#23404f"/><path d="M-7 -69 Q0 -62 7 -69" stroke="#23404f" stroke-width="3.2" fill="none" stroke-linecap="round"/>'
+ +'<circle cx="-13" cy="-71" r="4.6" fill="#ffb3a0"/><circle cx="13" cy="-71" r="4.6" fill="#ffb3a0"/></g>';}
+function man(x,y,s,robe,mood){var mouth=mood==='sad'?'<path d="M-8 -66 Q0 -73 8 -66" stroke="#23404f" stroke-width="3.4" fill="none" stroke-linecap="round"/>':'<path d="M-8 -70 Q0 -62 8 -70" stroke="#23404f" stroke-width="3.4" fill="none" stroke-linecap="round"/>';
+ return '<g transform="translate('+x+','+y+') scale('+s+')">'
+ +'<path d="M-24 0 L-15 -78 Q0 -88 15 -78 L24 0 Z" fill="'+(robe||'#f3ead2')+'" stroke="#c9b183" stroke-width="2.5"/>'
+ +'<circle cx="-27" cy="-52" r="8.5" fill="#eebd85"/><circle cx="27" cy="-52" r="8.5" fill="#eebd85"/>'
+ +'<circle cx="0" cy="-96" r="24" fill="#f2c184"/><path d="M-24 -100 a24 24 0 0 1 48 0 l4 16 h-56 Z" fill="#ffffff" stroke="#d9d2bd" stroke-width="2"/><rect x="-24" y="-116" width="48" height="9" rx="4.5" fill="#8a5a2b"/>'
+ +'<circle cx="-8.5" cy="-94" r="3.3" fill="#23404f"/><circle cx="8.5" cy="-94" r="3.3" fill="#23404f"/>'+mouth
+ +'<path d="M-11 -58 Q0 -44 11 -58 L8 -40 Q0 -34 -8 -40 Z" fill="#5b4632"/></g>';}
+function goat(x,y,s){return '<g transform="translate('+x+','+y+') scale('+s+')">'
+ +'<ellipse cx="0" cy="-26" rx="30" ry="19" fill="#ffffff" stroke="#cfd8dc" stroke-width="2.5"/>'
+ +'<circle cx="32" cy="-42" r="14" fill="#ffffff" stroke="#cfd8dc" stroke-width="2.5"/>'
+ +'<path d="M26 -54 q-6 -12 -16 -12 M38 -54 q2 -13 12 -15" stroke="#b08968" stroke-width="4.5" fill="none" stroke-linecap="round"/>'
+ +'<circle cx="36" cy="-44" r="2.8" fill="#23404f"/><ellipse cx="44" cy="-36" rx="5" ry="4" fill="#f2b8c6"/>'
+ +'<rect x="-24" y="-14" width="7" height="16" rx="3" fill="#eceff1"/><rect x="14" y="-14" width="7" height="16" rx="3" fill="#eceff1"/>'
+ +'<path d="M-30 -34 q-12 -4 -12 -16" stroke="#cfd8dc" stroke-width="5" fill="none" stroke-linecap="round"/></g>';}
+function coin(x,y,s){return '<g transform="translate('+x+','+y+') scale('+s+')"><circle r="17" fill="#ffd93c" stroke="#d9940d" stroke-width="4"/><text y="7" text-anchor="middle" font-size="19" font-weight="bold" fill="#a96f06">د</text></g>';}
+function svgWrap(inner){return '<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg" role="img">'+inner+'</svg>';}
+document.getElementById('heroScene').innerHTML=svgWrap(sky(mosque(150,345,1.05)+house(420,350,.95,false)+house(600,352,.8,false)+palm(310,352,1)+palm(700,355,.85)+boy(360,415,1.15)+girl(455,415,1.15)+goat(560,420,.8)+goat(140,422,.7)));
+/* ============ STATE & NAVIGASI ============ */
+var LS='mpiTsalabahV1';
+var state={done:{},nama:'',kuis:null,evaluasi:null,game:null};
+try{var saved=JSON.parse(localStorage.getItem(LS));if(saved)state=Object.assign(state,saved);}catch(e){}
+function save(){try{localStorage.setItem(LS,JSON.stringify(state));}catch(e){}}
+var MENU=[
+ {id:'tujuan',ic:'🎯',label:'Tujuan Pembelajaran'},
+ {id:'video',ic:'🎬',label:'Video Pembelajaran'},
+ {id:'materi',ic:'📖',label:'Materi Akidah Akhlak'},
+ {id:'game',ic:'🎮',label:'Game Tantangan Akhlak'},
+ {id:'kuis',ic:'🧠',label:'Kuis Interaktif'},
+ {id:'evaluasi',ic:'📝',label:'Evaluasi Akhir'},
+ {id:'hasil',ic:'🏆',label:'Hasil Belajar'}];
+function renderMenu(){var g=document.getElementById('menuGrid');g.innerHTML='';
+ MENU.forEach(function(m){var b=document.createElement('button');b.className='mcard'+(state.done[m.id]?' finished':'');
+  b.innerHTML='<span class="done">✓</span><span class="ic">'+m.ic+'</span>'+m.label;
+  b.onclick=function(){clickSnd();go(m.id);};g.appendChild(b);});
+ var n=MENU.filter(function(m){return state.done[m.id];}).length;
+ document.getElementById('progressBar').style.width=Math.round(n/MENU.length*100)+'%';}
+function go(id){
+ var v=document.querySelector('#vidBox video');if(v&&!v.paused)v.pause();
+ var fr=document.querySelector('#vidBox iframe');
+ if(fr){
+  if(id!=='video'){if(!fr.dataset.src&&fr.src&&fr.src!=='about:blank')fr.dataset.src=fr.src;fr.src='about:blank';}
+  else if(fr.dataset.src&&fr.src!==fr.dataset.src){fr.src=fr.dataset.src;}
+ }
+ document.querySelectorAll('.page').forEach(function(p){p.classList.remove('active');});
+ document.getElementById('page-'+id).classList.add('active');window.scrollTo(0,0);clickSnd();
+ if(id==='menu')renderMenu();if(id==='hasil'){finishSection('hasil');renderDash();}
+ if(id==='game'&&!gameStarted)startGame();
+ if(id==='kuis'&&!quizStarted)startQuiz();
+ if(id==='evaluasi'&&!evalStarted)startEval();}
+function finishSection(id){state.done[id]=true;save();renderMenu();}
+function openModal(id){document.getElementById(id).classList.add('show');clickSnd();}
+function closeModal(id){document.getElementById(id).classList.remove('show');clickSnd();}
+function toggleFS(){if(document.fullscreenElement){document.exitFullscreen();}else if(document.documentElement.requestFullscreen){document.documentElement.requestFullscreen();}}
+
+/* ============ SUARA (WebAudio) ============ */
+var AC=null;
+function ac(){if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)();}catch(e){}}if(AC&&AC.state==='suspended')AC.resume();return AC;}
+function tone(f,t,d,type,vol){var c=ac();if(!c)return;var o=c.createOscillator(),g=c.createGain();
+ o.type=type||'sine';o.frequency.value=f;g.gain.setValueAtTime(vol||.14,c.currentTime+t);
+ g.gain.exponentialRampToValueAtTime(.001,c.currentTime+t+d);o.connect(g);g.connect(c.destination);
+ o.start(c.currentTime+t);o.stop(c.currentTime+t+d+.05);}
+function clickSnd(){tone(660,0,.09,'triangle',.08);}
+function rightSnd(){tone(659,0,.16,'triangle',.15);tone(880,.13,.22,'triangle',.15);tone(1175,.26,.3,'triangle',.13);}
+function wrongSnd(){tone(300,0,.2,'sine',.13);tone(240,.16,.28,'sine',.13);}
+var musicOn=false,musicTimer=null;
+function toggleMusic(){musicOn=!musicOn;document.getElementById('musicBtn').textContent=musicOn?'🔇':'🎵';
+ if(musicOn){var notes=[523,587,659,784,659,587,523,440],i=0;
+  var play=function(){if(!musicOn)return;tone(notes[i%notes.length],0,.85,'sine',.05);tone(notes[i%notes.length]/2,0,.85,'sine',.03);i++;};
+  play();musicTimer=setInterval(play,900);}
+ else if(musicTimer){clearInterval(musicTimer);musicTimer=null;}}
+
+/* ============ VIDEO ============ */
+function loadLocalVideo(ev){var f=ev.target.files[0];if(!f)return;
+ var url=URL.createObjectURL(f);
+ document.getElementById('vidBox').innerHTML='<video controls autoplay src="'+url+'"></video>';clickSnd();}
+function loadYouTube(){var u=document.getElementById('ytUrl').value.trim();
+ var yt=u.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{6,})/);
+ var gd=u.match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?(?:[^#]*&)?id=)([A-Za-z0-9_-]{10,})/);
+ var embed='';
+ if(yt){embed='https://www.youtube.com/embed/'+yt[1];}
+ else if(gd){embed='https://drive.google.com/file/d/'+gd[1]+'/preview';}
+ else{alert('Tautan belum benar. Gunakan link YouTube atau Google Drive (contoh: https://drive.google.com/file/d/...)');return;}
+ document.getElementById('vidBox').innerHTML='<iframe src="'+embed+'" data-src="'+embed+'" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';clickSnd();}
+
+/* ============ MATERI ============ */
+var MATERI_BAD=[
+ {ic:'🔒',n:'Kikir',d:'Tidak mau berbagi padahal mampu.',c:'Punya banyak permen tetapi tidak mau memberi sedikit pun kepada teman.',m:'Harta dan rezeki adalah titipan Allah, berbagilah!',r:'Pernahkah kamu enggan berbagi? Apa perasaanmu saat itu?'},
+ {ic:'👑',n:'Sombong',d:'Merasa diri lebih baik daripada orang lain.',c:'Meremehkan teman karena merasa paling pintar atau paling kaya.',m:'Semua kebaikan berasal dari Allah, tidak pantas kita sombong.',r:'Apa yang kamu lakukan saat mendapat nilai bagus?'},
+ {ic:'😒',n:'Tidak Bersyukur',d:'Tidak menghargai nikmat Allah.',c:'Mengeluh terus padahal sudah diberi makanan, kesehatan, dan keluarga.',m:'Ucapkan alhamdulillah dan gunakan nikmat untuk kebaikan.',r:'Nikmat apa yang kamu syukuri hari ini?'},
+ {ic:'💤',n:'Lalai',d:'Mengabaikan kewajiban dan tanggung jawab.',c:'Asyik bermain sampai lupa salat dan lupa mengerjakan PR.',m:'Utamakan kewajiban, baru bermain.',r:'Kewajiban apa yang kadang kamu lupakan?'}];
+var MATERI_GOOD=[
+ {ic:'🤲',n:'Syukur',d:'Menggunakan nikmat Allah dengan baik.',c:'Mengucap alhamdulillah, menjaga kesehatan, dan rajin belajar.',m:'Bersyukur membuat hati tenang dan nikmat bertambah.',r:'Bagaimana caramu bersyukur hari ini?'},
+ {ic:'🎁',n:'Dermawan',d:'Senang berbagi kepada sesama.',c:'Membagi bekal kepada teman yang tidak membawa makanan.',m:'Berbagi tidak membuat kita miskin, justru hati jadi kaya.',r:'Apa yang bisa kamu bagikan minggu ini?'},
+ {ic:'🌾',n:'Rendah Hati',d:'Tidak menyombongkan diri.',c:'Tetap ramah dan mau berteman dengan siapa saja walau berprestasi.',m:'Seperti padi, semakin berisi semakin merunduk.',r:'Siapa teman yang rendah hati menurutmu?'},
+ {ic:'✅',n:'Amanah',d:'Melaksanakan tanggung jawab dengan baik.',c:'Menjaga titipan teman dan mengerjakan tugas piket dengan sungguh-sungguh.',m:'Anak amanah dipercaya dan disayang banyak orang.',r:'Tugas apa yang menjadi amanahmu di sekolah?'}];
+function renderMateri(){[['cardsBad',MATERI_BAD,'bad'],['cardsGood',MATERI_GOOD,'good']].forEach(function(cfg){
+ var box=document.getElementById(cfg[0]);box.innerHTML='';
+ cfg[1].forEach(function(m){var b=document.createElement('button');b.className='acard '+cfg[2];
+  b.innerHTML='<span class="ic">'+m.ic+'</span><h3>'+m.n+'</h3><b>'+m.d+'</b><div class="tap">👆 Ketuk untuk contoh & pesan moral</div>'
+   +'<div class="detail"><p><b>Contoh sehari-hari:</b> '+m.c+'</p><p><b>Pesan moral:</b> '+m.m+'</p><p><b>Renungkan:</b> '+m.r+'</p></div>';
+  b.onclick=function(){b.classList.toggle('open');clickSnd();};box.appendChild(b);});});}
+renderMateri();
+
+/* ============ GAME ============ */
+var GAME=[
+ {q:'Temanmu tidak membawa bekal dan terlihat lapar. Apa yang sebaiknya kamu lakukan?',opts:[
+   {t:'🍱 Membagi bekalku dengannya',ok:true,why:'Berbagi bekal adalah sikap dermawan yang disukai Allah.'},
+   {t:'🙈 Pura-pura tidak melihat',ok:false,why:'Kita sebaiknya peduli pada teman yang kesulitan.'},
+   {t:'😋 Makan sendiri di depannya',ok:false,why:'Itu sikap kikir. Yuk, belajar berbagi!'}]},
+ {q:'Kamu mendapat uang saku lebih dari biasanya. Bagaimana menggunakannya?',opts:[
+   {t:'🧸 Membeli mainan mahal untuk pamer',ok:false,why:'Pamer adalah sikap sombong. Gunakan uang dengan bijak.'},
+   {t:'🐷 Menabung dan menyisihkan untuk sedekah',ok:true,why:'Menabung dan bersedekah adalah cara bersyukur yang hebat!'},
+   {t:'🍬 Menghabiskan semuanya untuk jajan',ok:false,why:'Boros itu tidak baik. Sisihkan untuk ditabung dan berbagi.'}]},
+ {q:'Kamu dipuji guru karena mendapat nilai bagus. Bagaimana sikapmu?',opts:[
+   {t:'😌 Mengucap alhamdulillah dan tetap rendah hati',ok:true,why:'Rendah hati dan bersyukur adalah akhlak mulia.'},
+   {t:'👑 Merasa paling pintar di kelas',ok:false,why:'Merasa paling hebat adalah sikap sombong.'},
+   {t:'😏 Mengejek teman yang nilainya rendah',ok:false,why:'Mengejek teman menyakiti hati dan dilarang dalam Islam.'}]},
+ {q:'Kamu melihat teman kesulitan membawa buku yang banyak. Apa yang kamu lakukan?',opts:[
+   {t:'🏃 Berlari meninggalkannya',ok:false,why:'Kita dianjurkan tolong-menolong dalam kebaikan.'},
+   {t:'😂 Menertawakannya',ok:false,why:'Menertawakan teman yang kesulitan itu tidak baik.'},
+   {t:'🤝 Membantunya membawa sebagian buku',ok:true,why:'Menolong teman adalah perilaku terpuji!'}]},
+ {q:'Kamu mendapatkan banyak nikmat: sehat, punya keluarga, dan bisa sekolah. Apa yang harus kamu lakukan?',opts:[
+   {t:'🤲 Bersyukur kepada Allah dan berbuat baik',ok:true,why:'Syukur membuat nikmat bertambah dan hati tenang.'},
+   {t:'😒 Mengeluh karena ingin lebih banyak lagi',ok:false,why:'Mengeluh terus adalah tanda tidak bersyukur.'},
+   {t:'💤 Melupakan ibadah karena asyik bermain',ok:false,why:'Jangan lalai! Ibadah adalah kewajiban kita.'}]}];
+var gameStarted=false,gameIdx=0,gameStars=0,gameTried=false;
+function startGame(){gameStarted=true;gameIdx=0;gameStars=0;renderGame();}
+function renderGame(){var a=document.getElementById('gameArea');
+ if(gameIdx>=GAME.length){var badge=gameStars>=5?'🏅 Bintang Akhlak Mulia':(gameStars>=3?'⭐ Anak Dermawan':'🌱 Terus Berlatih');
+  a.innerHTML='<div class="stars">'+'⭐'.repeat(gameStars)+'☆'.repeat(5-gameStars)+'</div>'
+   +'<p style="text-align:center;font-size:20px"><b>Misi selesai!</b> Kamu mengumpulkan <b>'+gameStars+' bintang</b>.</p>'
+   +'<p style="text-align:center"><span class="badge">'+badge+'</span></p>'
+   +'<button class="bigbtn" onclick="startGame()">🔄 Main Lagi</button>'
+   +'<button class="bigbtn gold" onclick="go(\'kuis\')">Lanjut ke Kuis 🧠</button>';
+  state.game={stars:gameStars};finishSection('game');return;}
+ var g=GAME[gameIdx];gameTried=false;
+ a.innerHTML='<div class="qhead"><span class="pill">Tantangan '+(gameIdx+1)+' dari '+GAME.length+'</span><span class="pill green">⭐ '+gameStars+'</span></div>'
+  +'<p class="qtext">'+g.q+'</p><div id="gameOpts"></div><div class="feedback" id="gameFb"></div>';
+ var box=document.getElementById('gameOpts');
+ g.opts.forEach(function(o){var b=document.createElement('button');b.className='choice';b.textContent=o.t;
+  b.onclick=function(){var fb=document.getElementById('gameFb');
+   if(o.ok){rightSnd();b.classList.add('right');if(!gameTried)gameStars++;
+    fb.className='feedback ok';fb.innerHTML='<span class="starpop" style="font-size:30px">⭐</span> <b>Hebat! Kamu memilih perilaku terpuji.</b><br>'+o.why
+     +'<button class="bigbtn" style="margin-top:10px" onclick="gameIdx++;renderGame()">Tantangan Berikutnya ➡️</button>';
+    box.querySelectorAll('button').forEach(function(x){x.disabled=true;});}
+   else{wrongSnd();gameTried=true;b.classList.add('wrong');b.disabled=true;
+    fb.className='feedback no';fb.innerHTML='💡 <b>Belum tepat, yuk pikirkan lagi.</b><br>'+o.why;}};
+  box.appendChild(b);});}
+
+/* ============ SOAL KUIS (15 PG + 5 Benar/Salah) ============ */
+var KUIS=[
+ {q:'Apa yang dimaksud dengan sifat kikir?',o:['Tidak mau berbagi padahal mampu','Senang menolong teman','Rajin beribadah','Suka menabung'],a:0,e:'Kikir artinya enggan berbagi padahal mampu.'},
+ {q:'Mengapa kita harus bersyukur kepada Allah?',o:['Agar dipuji teman','Karena semua nikmat berasal dari Allah','Agar terlihat kaya','Supaya tidak perlu belajar'],a:1,e:'Semua nikmat adalah pemberian Allah, maka kita wajib bersyukur.'},
+ {q:'Apa pelajaran utama dari kisah Tsa\'labah?',o:['Harta membuat kita boleh lalai','Jangan kikir dan tidak bersyukur setelah diberi nikmat','Kita harus meminta harta sebanyak-banyaknya','Berbagi membuat kita miskin'],a:1,e:'Kisah Tsa\'labah mengajarkan bahaya kikir dan tidak bersyukur.'},
+ {q:'Bagaimana sikap anak yang dermawan?',o:['Menyimpan semua miliknya sendiri','Senang berbagi dengan sesama','Suka pamer kepada teman','Enggan menolong'],a:1,e:'Dermawan artinya senang berbagi.'},
+ {q:'Apa akibat dari sifat sombong?',o:['Disukai banyak teman','Dijauhi teman dan dibenci Allah','Menjadi semakin pintar','Hati menjadi tenang'],a:1,e:'Sombong membuat kita dijauhi teman dan dibenci Allah.'},
+ {q:'Bagaimana cara menggunakan harta dengan baik?',o:['Untuk pamer','Dihabiskan untuk jajan','Untuk kebutuhan, ditabung, dan disedekahkan','Disimpan dan tidak pernah dipakai'],a:2,e:'Harta digunakan untuk kebutuhan, tabungan, dan sedekah.'},
+ {q:'Apa yang harus dilakukan ketika teman membutuhkan bantuan?',o:['Menolongnya dengan ikhlas','Membiarkannya','Menertawakannya','Meminta imbalan besar'],a:0,e:'Tolong-menolong dalam kebaikan adalah akhlak mulia.'},
+ {q:'Pada awal kisah, kehidupan Tsa\'labah adalah…',o:['Sangat kaya raya','Sederhana','Menjadi raja','Tinggal di istana'],a:1,e:'Awalnya Tsa\'labah hidup sederhana.'},
+ {q:'Setelah hartanya banyak, Tsa\'labah menjadi…',o:['Semakin dermawan','Lalai dan kikir','Semakin rajin berbagi','Rendah hati'],a:1,e:'Ia menjadi lalai dan enggan berbagi.'},
+ {q:'Sikap rendah hati artinya…',o:['Merasa paling hebat','Tidak menyombongkan diri','Malu bertanya','Tidak mau bergaul'],a:1,e:'Rendah hati berarti tidak sombong.'},
+ {q:'Ucapan yang kita ucapkan saat mendapat nikmat adalah…',o:['Astaghfirullah','Alhamdulillah','Masyaallah saja','Tidak perlu berucap'],a:1,e:'Kita mengucap alhamdulillah sebagai tanda syukur.'},
+ {q:'Sikap lalai contohnya adalah…',o:['Salat tepat waktu','Lupa salat karena asyik bermain','Mengerjakan PR','Membantu orang tua'],a:1,e:'Lupa kewajiban karena bermain adalah sikap lalai.'},
+ {q:'Anak yang amanah akan…',o:['Menghilangkan titipan teman','Menjaga titipan dan tanggung jawabnya','Berbohong kepada guru','Malas mengerjakan piket'],a:1,e:'Amanah artinya dapat dipercaya dan bertanggung jawab.'},
+ {q:'Harta yang kita miliki sebenarnya adalah…',o:['Milik kita selamanya','Titipan dari Allah','Hasil usaha kita sendiri saja','Tidak perlu dipertanggungjawabkan'],a:1,e:'Harta adalah titipan Allah yang harus digunakan untuk kebaikan.'},
+ {q:'Perilaku terpuji yang bisa kita lakukan di sekolah adalah…',o:['Membagi bekal dengan teman','Mengejek teman','Menyembunyikan alat tulis teman','Berisik saat guru menjelaskan'],a:0,e:'Berbagi bekal adalah perilaku terpuji.'},
+ {q:'Benar atau Salah: Berbagi membuat kita menjadi miskin.',o:['Benar','Salah'],a:1,e:'Salah. Berbagi mendatangkan berkah dan pahala.'},
+ {q:'Benar atau Salah: Orang yang bersyukur akan ditambah nikmatnya oleh Allah.',o:['Benar','Salah'],a:0,e:'Benar. Allah berjanji menambah nikmat bagi yang bersyukur.'},
+ {q:'Benar atau Salah: Sombong adalah sifat yang disukai Allah.',o:['Benar','Salah'],a:1,e:'Salah. Allah tidak menyukai orang yang sombong.'},
+ {q:'Benar atau Salah: Tsa\'labah menjadi contoh perilaku yang harus dihindari.',o:['Benar','Salah'],a:0,e:'Benar. Sikap kikir dan lalainya harus kita hindari.'},
+ {q:'Benar atau Salah: Kita boleh lalai beribadah jika sedang sibuk.',o:['Benar','Salah'],a:1,e:'Salah. Ibadah adalah kewajiban yang tidak boleh ditinggalkan.'}];
+
+/* ============ SOAL EVALUASI (10 PG + 5 B/S + 5 Situasi) ============ */
+var EVALUASI=[
+ {q:'Sifat tercela yang ditunjukkan Tsa\'labah setelah kaya adalah…',o:['Dermawan dan syukur','Kikir dan lalai','Jujur dan amanah','Sabar dan rendah hati'],a:1,e:'Setelah kaya ia menjadi kikir dan lalai.'},
+ {q:'Lawan kata dari kikir adalah…',o:['Sombong','Dermawan','Lalai','Boros'],a:1,e:'Lawan kikir adalah dermawan.'},
+ {q:'Allah Swt. menyukai hamba yang…',o:['Sombong','Bersyukur dan dermawan','Kikir','Lalai'],a:1,e:'Allah menyukai hamba yang bersyukur dan dermawan.'},
+ {q:'Contoh sikap tidak bersyukur adalah…',o:['Mengucap alhamdulillah','Selalu mengeluh atas nikmat Allah','Berbagi makanan','Menjaga kesehatan'],a:1,e:'Selalu mengeluh adalah tanda tidak bersyukur.'},
+ {q:'Ketika mendapat rezeki lebih, sebaiknya kita…',o:['Pamer kepada teman','Bersedekah dan menabung','Menghabiskannya sekaligus','Menyembunyikannya dari semua orang'],a:1,e:'Rezeki lebih sebaiknya disedekahkan dan ditabung.'},
+ {q:'Sikap sombong dapat membuat kita…',o:['Banyak teman','Dijauhi teman','Hati tenang','Semakin disayang Allah'],a:1,e:'Orang sombong dijauhi teman.'},
+ {q:'Janji Tsa\'labah sebelum kaya adalah akan…',o:['Membeli istana','Berbagi jika diberi harta','Pergi jauh','Tidak beribadah lagi'],a:1,e:'Ia berjanji akan berbagi jika kaya, tetapi ingkar.'},
+ {q:'Mengingkari janji termasuk sikap…',o:['Terpuji','Tercela','Biasa saja','Dianjurkan'],a:1,e:'Ingkar janji adalah sikap tercela.'},
+ {q:'Perilaku amanah di rumah contohnya…',o:['Menjaga barang titipan orang tua','Bermain sampai lupa waktu','Berbohong','Malas membantu'],a:0,e:'Menjaga titipan adalah amanah.'},
+ {q:'Hikmah kisah Tsa\'labah bagi kita adalah…',o:['Harta lebih penting dari ibadah','Jangan sampai harta membuat lupa kepada Allah','Kita tidak boleh kaya','Berbagi itu merugikan'],a:1,e:'Harta tidak boleh membuat kita lupa kepada Allah.'},
+ {q:'Benar atau Salah: Rendah hati berarti merasa diri paling rendah dan tidak percaya diri.',o:['Benar','Salah'],a:1,e:'Salah. Rendah hati artinya tidak sombong, tetap percaya diri dengan baik.'},
+ {q:'Benar atau Salah: Sedekah dapat dilakukan dengan senyuman dan perbuatan baik.',o:['Benar','Salah'],a:0,e:'Benar. Senyum dan perbuatan baik juga sedekah.'},
+ {q:'Benar atau Salah: Nikmat sehat harus disyukuri dengan menjaga tubuh dan rajin beribadah.',o:['Benar','Salah'],a:0,e:'Benar. Menjaga kesehatan adalah bentuk syukur.'},
+ {q:'Benar atau Salah: Orang kikir akan disukai banyak teman.',o:['Benar','Salah'],a:1,e:'Salah. Orang kikir dijauhi teman.'},
+ {q:'Benar atau Salah: Kita harus tetap taat kepada Allah dalam keadaan senang maupun susah.',o:['Benar','Salah'],a:0,e:'Benar. Ketaatan berlaku dalam segala keadaan.'},
+ {q:'Situasi: Sinta punya dua pensil, temannya tidak punya pensil untuk menulis. Sikap terpuji Sinta adalah…',o:['Menyembunyikan pensilnya','Meminjamkan satu pensil kepada temannya','Memamerkan pensilnya','Menjual pensilnya dengan mahal'],a:1,e:'Meminjamkan pensil adalah sikap dermawan dan peduli.'},
+ {q:'Situasi: Budi menang lomba dan dipuji banyak orang. Sikap yang benar adalah…',o:['Meremehkan peserta lain','Bersyukur dan tetap rendah hati','Berhenti berlatih selamanya','Sombong kepada teman'],a:1,e:'Bersyukur dan rendah hati adalah sikap yang benar.'},
+ {q:'Situasi: Saat azan berkumandang, Rina sedang asyik bermain. Yang harus Rina lakukan adalah…',o:['Melanjutkan bermain sampai lupa','Berhenti bermain dan segera salat','Salat nanti saja kalau ingat','Bermain lebih lama'],a:1,e:'Salat adalah kewajiban yang harus didahulukan.'},
+ {q:'Situasi: Dedi menemukan uang di halaman sekolah. Sikap amanah Dedi adalah…',o:['Mengambilnya untuk jajan','Menyerahkannya kepada guru','Menyembunyikannya','Membagikannya diam-diam'],a:1,e:'Menyerahkan kepada guru adalah sikap amanah dan jujur.'},
+ {q:'Situasi: Keluarga Ani mendapat rezeki lebih bulan ini. Sikap bersyukur yang tepat adalah…',o:['Berfoya-foya','Bersedekah kepada yang membutuhkan','Pamer ke tetangga','Lupa beribadah'],a:1,e:'Bersedekah adalah wujud syukur atas rezeki.'}];
+
+/* ============ MESIN SOAL ============ */
+function shuffle(arr){var a=arr.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function prepareQs(bank){return shuffle(bank).map(function(item){
+ var opts=item.o.map(function(t,i){return{t:t,ok:i===item.a};});
+ return{q:item.q,opts:shuffle(opts),e:item.e};});}
+var quizStarted=false,quizQs=[],quizIdx=0,quizScore=0,quizRight=0;
+function startQuiz(){quizStarted=true;quizQs=prepareQs(KUIS);quizIdx=0;quizScore=0;quizRight=0;renderQuiz();}
+function renderQuiz(){var a=document.getElementById('quizArea');
+ if(quizIdx>=quizQs.length){var pct=Math.round(quizRight/quizQs.length*100);
+  a.innerHTML='<div class="stars">'+(pct>=80?'⭐⭐⭐':pct>=60?'⭐⭐':'⭐')+'</div>'
+   +'<p style="text-align:center;font-size:20px"><b>Kuis selesai!</b><br>Jawaban benar: <b>'+quizRight+' dari '+quizQs.length+'</b> ('+pct+'%)<br>Skor: <b>'+quizScore+'</b></p>'
+   +'<button class="bigbtn" onclick="startQuiz()">🔄 Ulangi Kuis</button>'
+   +'<button class="bigbtn gold" onclick="go(\'evaluasi\')">Lanjut ke Evaluasi 📝</button>';
+  state.kuis={benar:quizRight,total:quizQs.length,skor:quizScore,persen:pct};finishSection('kuis');return;}
+ var item=quizQs[quizIdx];
+ a.innerHTML='<div class="qhead"><span class="pill">Soal '+(quizIdx+1)+' dari '+quizQs.length+'</span><span class="pill green">Skor: '+quizScore+'</span></div>'
+  +'<p class="qtext">'+item.q+'</p><div id="quizOpts"></div><div class="feedback" id="quizFb"></div>';
+ var box=document.getElementById('quizOpts');
+ item.opts.forEach(function(o){var b=document.createElement('button');b.className='choice';b.textContent=o.t;
+  b.onclick=function(){var fb=document.getElementById('quizFb');
+   box.querySelectorAll('button').forEach(function(x){x.disabled=true;});
+   if(o.ok){rightSnd();b.classList.add('right');quizRight++;quizScore+=5;
+    fb.className='feedback ok';fb.innerHTML='🎉 <b>Benar! Hebat!</b><br>'+item.e;}
+   else{wrongSnd();b.classList.add('wrong');
+    box.querySelectorAll('button').forEach(function(x,i){if(item.opts[i].ok)x.classList.add('right');});
+    fb.className='feedback no';fb.innerHTML='💡 <b>Belum tepat.</b><br>'+item.e;}
+   fb.innerHTML+='<button class="bigbtn" style="margin-top:10px" onclick="quizIdx++;renderQuiz()">Soal Berikutnya ➡️</button>';};
+  box.appendChild(b);});}
+
+var evalStarted=false,evalQs=[],evalIdx=0,evalAnswers=[];
+function startEval(){evalStarted=true;evalQs=prepareQs(EVALUASI);evalIdx=0;evalAnswers=[];renderEval();}
+function kategori(n){return n>=90?'🏅 Bintang Akhlak Mulia':n>=80?'🌟 Hebat dan Berkarakter':n>=70?'🌱 Terus Berlatih':'📚 Ayo Belajar Kembali';}
+function renderEval(){var a=document.getElementById('evalArea');
+ if(evalIdx>=evalQs.length){var benar=evalAnswers.filter(function(x){return x.ok;}).length;
+  var nilai=benar*5;
+  a.innerHTML='<div class="stars">'+(nilai>=90?'⭐⭐⭐':nilai>=70?'⭐⭐':'⭐')+'</div>'
+   +'<p style="text-align:center;font-size:22px"><b>Evaluasi selesai!</b></p>'
+   +'<p style="text-align:center;font-size:19px">Jawaban benar: <b>'+benar+' dari '+evalQs.length+'</b></p>'
+   +'<p style="text-align:center;font-size:34px"><b>Nilai: '+nilai+'</b></p>'
+   +'<p style="text-align:center"><span class="badge">'+kategori(nilai)+'</span></p>'
+   +'<button class="bigbtn" onclick="startEval()">🔄 ULANGI EVALUASI</button>'
+   +'<button class="bigbtn gold" onclick="showReview()">📖 LIHAT PEMBAHASAN</button>'
+   +'<button class="bigbtn blue" onclick="go(\'hasil\')">🏆 Lihat Hasil Belajar</button><div id="reviewBox"></div>';
+  state.evaluasi={benar:benar,total:evalQs.length,nilai:nilai,predikat:kategori(nilai)};
+  finishSection('evaluasi');return;}
+ var item=evalQs[evalIdx];
+ a.innerHTML='<div class="qhead"><span class="pill">Soal '+(evalIdx+1)+' dari '+evalQs.length+'</span><span class="pill green">Benar = 5 poin</span></div>'
+  +'<p class="qtext">'+item.q+'</p><div id="evalOpts"></div>';
+ var box=document.getElementById('evalOpts');
+ item.opts.forEach(function(o){var b=document.createElement('button');b.className='choice';b.textContent=o.t;
+  b.onclick=function(){clickSnd();evalAnswers.push({q:item.q,pilih:o.t,benar:item.opts.filter(function(x){return x.ok;})[0].t,ok:o.ok,e:item.e});
+   evalIdx++;renderEval();};
+  box.appendChild(b);});}
+function showReview(){var box=document.getElementById('reviewBox');if(!box)return;
+ box.innerHTML='<h3 class="secttl">📖 Pembahasan</h3>'+evalAnswers.map(function(x,i){
+  return '<div class="review '+(x.ok?'ok':'no')+'"><b>'+(i+1)+'. '+x.q+'</b><br>'
+   +(x.ok?'✅ Jawabanmu: <b>'+x.pilih+'</b> (benar)':'❌ Jawabanmu: <b>'+x.pilih+'</b><br>✅ Jawaban benar: <b>'+x.benar+'</b>')
+   +'<br>💡 '+x.e+'</div>';}).join('');
+ box.scrollIntoView({behavior:'smooth'});}
+
+/* ============ HASIL BELAJAR ============ */
+function saveName(){state.nama=document.getElementById('namaInput').value.trim();save();clickSnd();renderDash();
+ alert(state.nama?'Nama "'+state.nama+'" tersimpan. Semangat belajar! 🌟':'Tulis dulu namamu ya.');}
+function renderDash(){document.getElementById('namaInput').value=state.nama||'';
+ var k=state.kuis,ev=state.evaluasi,g=state.game;
+ var benar=(k?k.benar:0)+(ev?ev.benar:0),total=(k?k.total:0)+(ev?ev.total:0);
+ var pct=total?Math.round(benar/total*100):0;
+ var badges='';
+ badges+='<span class="badge '+(g&&g.stars>=3?'':'locked')+'">🎮 Anak Dermawan'+(g?' ('+g.stars+'⭐)':'')+'</span>';
+ badges+='<span class="badge '+(k&&k.persen>=80?'':'locked')+'">🧠 Ahli Kuis Akhlak</span>';
+ badges+='<span class="badge '+(ev&&ev.nilai>=90?'':'locked')+'">🏅 Bintang Akhlak Mulia</span>';
+ badges+='<span class="badge '+(state.done.video?'':'locked')+'">🎬 Penonton Kisah</span>';
+ document.getElementById('dashArea').innerHTML=
+  '<p style="text-align:center;font-size:20px">Halo, <b>'+(state.nama||'Teman Hebat')+'</b>! 👋</p>'
+  +'<div class="dash">'
+  +'<div class="stat"><div class="v">'+(k?k.skor:'-')+'</div><div class="l">Skor Kuis</div></div>'
+  +'<div class="stat"><div class="v">'+(ev?ev.nilai:'-')+'</div><div class="l">Nilai Evaluasi</div></div>'
+  +'<div class="stat"><div class="v">'+benar+' / '+(total||0)+'</div><div class="l">Jawaban Benar</div></div>'
+  +'<div class="stat"><div class="v">'+(total?(total-benar):'-')+'</div><div class="l">Jawaban Salah</div></div>'
+  +'<div class="stat"><div class="v">'+pct+'%</div><div class="l">Persentase Keberhasilan</div></div>'
+  +'<div class="stat"><div class="v" style="font-size:19px;padding-top:8px">'+(ev?ev.predikat:'Belum evaluasi')+'</div><div class="l">Predikat</div></div>'
+  +'</div><h3 class="secttl">🏅 Lencana Pencapaian</h3><p style="text-align:center">'+badges+'</p>'
+  +'<p style="text-align:center;font-size:14.5px;color:#5b7380">Hasil tersimpan otomatis di perangkat ini.</p>';}
+
+/* ============ INIT ============ */
+renderMenu();
+</script>
+</body>
+</html>
